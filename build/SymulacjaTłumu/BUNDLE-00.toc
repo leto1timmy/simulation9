@@ -1,0 +1,3 @@
+([('SymulacjaTłumu',
+   '/Users/leto/Dev/9/simulation9/dist/SymulacjaTłumu',
+   'EXECUTABLE')],)
